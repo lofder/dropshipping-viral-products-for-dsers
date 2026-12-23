@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "dropshipping-viral-products-for-dsers",
+  "description": "Find viral dropshipping products in TikTok ads and source them with DSers: see featured ads by niche and country with likes, comments, and shares, match each advertised product to an AliExpress, 1688, or Alibaba supplier by image, and get shipping cost and landed cost to your market.",
+  "owner": {
+    "name": "lofder",
+    "url": "https://github.com/lofder"
+  },
+  "plugins": [
+    {
+      "name": "dropshipping-viral-products-for-dsers",
+      "description": "Find viral dropshipping products in TikTok ads and source them with DSers: see featured ads by niche and country with likes, comments, and shares, match each advertised product to an AliExpress, 1688, or Alibaba supplier by image, and get shipping cost and landed cost to your market.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "lofder",
+        "url": "https://github.com/lofder"
+      },
+      "homepage": "https://github.com/lofder/dropshipping-viral-products-for-dsers",
+      "repository": "https://github.com/lofder/dropshipping-viral-products-for-dsers",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "dropshipping",
+        "dropship",
+        "dropshipper",
+        "viral-products",
+        "tiktok",
+        "tiktok-ads",
+        "tiktok-ad-spy",
+        "ad-spy",
+        "ad-library",
+        "tiktok-trends",
+        "trending-products",
+        "tiktok-made-me-buy-it",
+        "winning-products",
+        "product-research",
+        "image-search",
+        "find-supplier",
+        "landed-cost",
+        "aliexpress",
+        "aliexpress-dropshipping",
+        "alibaba",
+        "1688",
+        "dvan",
+        "dsers",
+        "dsers-mcp",
+        "ecommerce",
+        "mcp",
+        "shopify",
+        "wix",
+        "woocommerce",
+        "ebay",
+        "tiktok-shop",
+        "amazon",
+        "walmart",
+        "big-cartel",
+        "jumpseller",
+        "bigcommerce",
+        "shopline",
+        "lpqv"
+      ]
+    }
+  ]
+}
